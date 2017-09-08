@@ -45,4 +45,4 @@ To update your pull request with changes, simply continue making commits in your
      - Solve any conflicts, then ```git rebase --continue``` until done.
 5. ```git push origin feature-my-new-feature```
 
-Happy Coding!
+Happy Coding! ✌️
