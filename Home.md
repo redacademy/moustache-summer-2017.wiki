@@ -1,1 +1,1 @@
-Welcome to the moustache-summer-2017 wiki!
+### [Simplified Git Workflow](wiki/Simplified-Git-Workflow)
