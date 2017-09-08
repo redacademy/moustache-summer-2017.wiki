@@ -1,0 +1,38 @@
+#### Starting a New Feature
+
+1. ```git checkout master```
+2. ```git pull --rebase```
+3. ```git checkout -b feature-my-new-feature```
+4. Make commits...
+
+#### Finishing a New Feature
+
+1. ```git checkout master```
+2. ```git pull rebase```
+3. ```git checkout feature-my-new-feature```
+4. ```git rebase master``` 
+    - Solve any conflicts, then ```git rebase --continue``` until done.
+5. ```git log --oneline```
+    - Copy the commit hash previous to your first commit on the feature.
+6. Squash your commits: ```git rebase -i [paste commit hash]```
+    - You'll see a list of your commits next to the word ```pick```
+    - Change all ```pick``` to ```s``` *except the top most ```pick```*
+    - Save and exit the VIM editor.
+7. Create a commit message for your squashed commits
+   - Remove all lines not beginning with ```#```.
+   - Add a commit message at the top of the file (no ```#``` in front).
+   - Save and exit the VIM editor.
+8. ```git push origin feature-my-new-feature```
+
+#### Creating a Pull-Request
+
+1. Locate your feature branch in the **Branches** tab in your github repo.
+2. Click **Create Pull Request** and leave a short description of the feature you finished.
+
+#### Responding to a Change Request
+
+To update your pull request with changes, simply continue making commits in your feature branch. 
+**Do not squash these new commits**, instead just push them to github (origin feature-my-new-feature) as normal.
+- When you branch has been merged, remove your local feature branch.
+
+Happy Coding!
