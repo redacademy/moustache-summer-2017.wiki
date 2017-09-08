@@ -8,7 +8,7 @@
 #### Finishing a New Feature
 
 1. ```git checkout master```
-2. ```git pull rebase```
+2. ```git pull --rebase```
 3. ```git checkout feature-my-new-feature```
 4. ```git rebase master``` 
     - Solve any conflicts, then ```git rebase --continue``` until done.
