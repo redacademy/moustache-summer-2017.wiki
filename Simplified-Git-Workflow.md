@@ -32,7 +32,17 @@
 #### Responding to a Change Request
 
 To update your pull request with changes, simply continue making commits in your feature branch. 
-**Do not squash these new commits**, instead just push them to github (origin feature-my-new-feature) as normal.
+
+*Do not squash these new commits* (Or, you'll end up with conflicts). Instead just push them to github as normal.
 - When you branch has been merged, remove your local feature branch.
+
+#### Solving Pull-Request Conflicts
+
+1. ```git checkout master```
+2. ```git pull --rebase origin master```
+3. ```git checkout feature-my-new-feature```
+4. ```git rebase master```
+     - Solve any conflicts, then ```git rebase --continue``` until done.
+5. ```git push origin feature-my-new-feature```
 
 Happy Coding!
